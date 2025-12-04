@@ -86,8 +86,43 @@ const MenuSix = () => {
                         </Link>
                       </li>
                       <li className={`sub-nav-item text-black`}>
-                        <a className="sub-nav-link font-medium" href="/pdf/gsic-new.pdf">
+                        <a
+                          className="sub-nav-link font-medium"
+                          href="/pdf/gsic-new.pdf"
+                        >
                           Download
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li
+                    className={`nav-item text-white h-full flex items-center justify-center ${
+                      pathname.includes("/pages/pdfview") ? "active" : ""
+                    }`}
+                  >
+                    <div className="nav-link text-title flex items-center gap-1">
+                      <span>List Of Winner</span>
+                      <span>
+                        <Icon.CaretDown className="text-sm" />
+                      </span>
+                    </div>
+                    <ul className="sub-nav">
+                      <li
+                        className={`sub-nav-item text-black ${
+                          pathname === "/pages/" ? "active" : ""
+                        }`}
+                      >
+                        <Link
+                          className="sub-nav-link font-medium"
+                          href="https://drive.google.com/drive/u/3/folders/1SU_r01wXxKeITolph4-WfhxIrrAdD-u8"
+                          target="_blank"
+                        >
+                          National
+                        </Link>
+                      </li>
+                      <li className={`sub-nav-item text-black`}>
+                        <a className="sub-nav-link font-medium" href="#">
+                          International
                         </a>
                       </li>
                     </ul>
@@ -160,7 +195,10 @@ const MenuSix = () => {
                       </Link>
                     </li>
                     <li className="sub-nav-item pl-3 pr-3 pt-2 pb-2">
-                      <a className="sub-nav-link text-base" href="/pdf/gsic-new.pdf">
+                      <a
+                        className="sub-nav-link text-base"
+                        href="/pdf/gsic-new.pdf"
+                      >
                         Download
                       </a>
                     </li>
