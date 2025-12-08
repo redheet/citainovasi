@@ -101,12 +101,19 @@ const MenuSix = () => {
                     }`}
                   >
                     <div className="nav-link text-title flex items-center gap-1">
-                      <span>List Of Winner</span>
+                      {/* <span>List Of Winner</span>
                       <span>
                         <Icon.CaretDown className="text-sm" />
-                      </span>
+                      </span> */}
+                      <Link
+                        className="nav-link text-title flex items-center gap-1"
+                        href="https://drive.google.com/drive/u/3/folders/1SU_r01wXxKeITolph4-WfhxIrrAdD-u8"
+                        target="_blank"
+                      >
+                        <span>List of Winner</span>
+                      </Link>
                     </div>
-                    <ul className="sub-nav">
+                    {/* <ul className="sub-nav">
                       <li
                         className={`sub-nav-item text-black ${
                           pathname === "/pages/" ? "active" : ""
@@ -125,7 +132,7 @@ const MenuSix = () => {
                           International
                         </a>
                       </li>
-                    </ul>
+                    </ul> */}
                   </li>
                 </ul>
               </div>
@@ -205,10 +212,23 @@ const MenuSix = () => {
                   </ul>
                 </li>
                 <li
+                  className={`nav-item-mobile h-full flex-column gap-2 pt-2 pb-2 pl-3 pr-3 pointer home ${
+                    openSubNavMobile === 1 ? "active" : ""
+                  }`}
+                  onClick={() => handleOpenSubNavMobile(1)}
+                >
+                  <Link
+                    className="nav-link-mobile flex items-center justify-between"
+                    href="https://drive.google.com/drive/u/3/folders/1SU_r01wXxKeITolph4-WfhxIrrAdD-u8"
+                  >
+                    <span className="body2 font-semibold">List of Winner</span>
+                  </Link>
+                </li>
+                <li
                   className={`nav-item-mobile h-full flex-column gap-2 pt-2 pb-2 pl-3 pr-3 pointer home`}
                 >
                   <a
-                    className="nav-link-mobile flex items-center justify-between"
+                    className="nav-link-mobile flex items-center justify-between text-orange"
                     href="https://registration.citainovasi.com"
                     target="_blank"
                   >
